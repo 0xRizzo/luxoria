@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>لكسوريا لحلول الأعمال | Luxoria Business Solutions</title>
+  <meta name="description" content="لكسوريا لحلول الأعمال - استشارات، أتمتة، وهوية رقمية موجهة للسوق السعودي والخليجي.">
+  <style>
+    :root {
+      --bg: #05060a;
+      --bg-soft: #0d0f18;
+      --bg-elevated: #151827;
+      --bg-chip: #1d2133;
+      --primary: #f5c451;
+      --primary-soft: rgba(245,196,81,0.12);
+      --accent: #7dd3fc;
+      --text-main: #f9fafb;
+      --text-muted: #9ca3af;
+      --border-subtle: rgba(148,163,184,0.24);
+      --shadow-soft: 0 18px 45px rgba(0,0,0,0.65);
+      --radius-xl: 22px;
+      --radius-full: 999px;
+      --transition-fast: 200ms ease;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top, #111827 0, #020617 45%, #000 100%);
+      color: var(--text-main);
+      font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans Arabic", "Tahoma", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .page-shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 18px 16px 40px;
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(to bottom, rgba(2,6,23,0.96), rgba(2,6,23,0.6), transparent);
+      border-bottom: 1px solid rgba(148,163,184,0.16);
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 10px 16px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 14px;
+      background: radial-gradient(circle at 10% 0, #f5c451, #a16207 48%, #020617 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 0 0, rgba(255,255,255,0.22), transparent 48%);
+      mix-blend-mode: screen;
+      opacity: 0.65;
+    }
+
+    .brand-mark span {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #111827;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 17px;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-text span {
+      display: block;
+      margin-top: 2px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 3px;
+      cursor: pointer;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform var(--transition-fast);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .chip {
+      padding: 5px 10px;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(148,163,184,0.4);
+      background: rgba(15,23,42,0.92);
+      font-size: 11px;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+    }
+
+    .chip-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 6px rgba(16,185,129,0.26);
+    }
+
+    .btn-primary {
+      border-radius: var(--radius-full);
+      border: none;
+      padding: 7px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      background: linear-gradient(120deg, #fbbf24, #f59e0b, #f97316);
+      color: #111827;
+      box-shadow: 0 14px 30px rgba(248,181,52,0.45);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn-primary span.icon {
+      transform: rotate(180deg);
+      font-size: 13px;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(248,181,52,0.6);
+      filter: brightness(1.02);
+    }
+
+    .btn-ghost {
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(148,163,184,0.5);
+      padding: 6px 14px;
+      font-size: 12px;
+      cursor: pointer;
+      background: rgba(15,23,42,0.8);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(15,23,42,1);
+      border-color: rgba(248,181,52,0.7);
+      transform: translateY(-1px);
+    }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 32px;
+      margin-top: 30px;
+      align-items: center;
+    }
+
+    .hero-left {
+      padding: 22px 20px;
+      border-radius: 30px;
+      background: radial-gradient(circle at top left, rgba(248,181,52,0.12), transparent 60%),
+                  linear-gradient(145deg, rgba(15,23,42,0.92), rgba(15,23,42,0.9));
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148,163,184,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.9);
+      border: 1px solid rgba(248,181,52,0.4);
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-pill span.tag-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), #f97316);
+      box-shadow: 0 0 0 5px rgba(248,181,52,0.35);
+    }
+
+    .hero-title {
+      font-size: clamp(26px, 3vw, 32px);
+      line-height: 1.35;
+      margin: 0 0 10px;
+    }
+
+    .hero-title span.highlight {
+      background: linear-gradient(110deg, #fbbf24, #f97316, #f5c451);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      max-width: 36rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .hero-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      border-top: 1px solid rgba(148,163,184,0.28);
+      padding-top: 12px;
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .hero-metric {
+      min-width: 110px;
+    }
+
+    .hero-metric strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 2px;
+      color: var(--primary);
+    }
+
+    .hero-right {
+      position: relative;
+      padding: 6px;
+    }
+
+    .hero-card {
+      border-radius: 26px;
+      background: radial-gradient(circle at top, #1f2937, #020617 70%);
+      border: 1px solid rgba(148,163,184,0.35);
+      padding: 16px 16px 18px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card-header {
+      display: flex;
+      justify-content: space_between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .hero-card-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .status-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 10px;
+      border: 1px solid rgba(245,196,81,0.6);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .stat-card {
+      padding: 10px;
+      border-radius: 16px;
+      background: rgba(15,23,42,0.95);
+      border: 1px solid rgba(148,163,184,0.35);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-label {
+      font-size: 10px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .stat-value {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .stat-badge {
+      font-size: 10px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(34,197,94,0.12);
+      color: #a7f3d0;
+      border: 1px solid rgba(34,197,94,0.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .stat-badge.negative {
+      background: rgba(248,113,113,0.12);
+      color: #fecaca;
+      border-color: rgba(248,113,113,0.5);
+    }
+
+    .mini-timeline {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(148,163,184,0.4);
+    }
+
+    .timeline-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 5px;
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    .timeline-row span.key {
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    .blur-orbit {
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border-radius: 999px;
+      background: radial-gradient(circle, rgba(248,181,52,0.2), transparent 65%);
+      top: -40px;
+      left: -50px;
+      filter: blur(6px);
+      opacity: 0.8;
+      pointer-events: none;
+    }
+
+    section {
+      margin-top: 42px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: flex-end;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 18px;
+      margin: 0 0 4px;
+    }
+
+    .section-sub {
+      margin: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      max-width: 30rem;
+    }
+
+    .tag-strip {
+      display: inline-flex;
+      gap: 6px;
+      padding: 3px;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(148,163,184,0.35);
+      background: rgba(15,23,42,0.9);
+      font-size: 10px;
+      color: var(--text-muted);
+      align-items: center;
+    }
+
+    .tag-strip span {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.9);
+    }
+
+    .tag-strip span.active {
+      background: linear-gradient(120deg, #fbbf24, #f97316);
+      color: #111827;
+      font-weight: 600;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      border-radius: var(--radius-xl);
+      padding: 16px 14px 16px;
+      background: linear-gradient(150deg, rgba(15,23,42,0.96), rgba(15,23,42,0.92));
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 14px 30px rgba(0,0,0,0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+
+    .card-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 14px;
+      background: radial-gradient(circle at 0 0, rgba(248,181,52,0.8), rgba(30,64,175,0.4));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .card-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.5);
+    }
+
+    .card-title {
+      font-size: 14px;
+      margin: 0 0 4px;
+    }
+
+    .card-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin: 0 0 10px;
+    }
+
+    .card-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 8px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .card-list li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .card-list li::before {
+      content: "•";
+      color: var(--primary);
+      font-size: 14px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      border-top: 1px dashed rgba(148,163,184,0.4);
+      padding-top: 8px;
+    }
+
+    .card-footer a {
+      font-size: 11px;
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card:hover {
+      border-color: rgba(248,181,52,0.7);
+      transform: translateY(-2px);
+      transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.85);
+    }
+
+    .stats-strip {
+      margin-top: 30px;
+      padding: 12px 14px;
+      border-radius: 20px;
+      background: linear-gradient(120deg, rgba(15,23,42,0.96), rgba(15,23,42,0.92));
+      border: 1px solid rgba(148,163,184,0.4);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .stats-strip-main {
+      font-size: 13px;
+      max-width: 20rem;
+      color: var(--text-muted);
+    }
+
+    .stats-strip-main strong {
+      color: var(--primary);
+    }
+
+    .stat-pill {
+      min-width: 120px;
+      padding: 8px 10px;
+      border-radius: 16px;
+      border: 1px solid rgba(148,163,184,0.5);
+      background: rgba(15,23,42,0.95);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .stat-pill .kpi {
+      display: block;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 20px;
+      margin-top: 12px;
+    }
+
+    .contact-card {
+      padding: 16px 14px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(15,23,42,0.97), rgba(15,23,42,0.9));
+      border: 1px solid rgba(148,163,184,0.4);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .contact-card h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+    }
+
+    .contact-card p {
+      margin: 0 0 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .field-group {
+      display: grid;
+      gap: 4px;
+      font-size: 11px;
+    }
+
+    label {
+      color: var(--text-muted);
+    }
+
+    input, textarea {
+      background: rgba(15,23,42,0.9);
+      border-radius: 13px;
+      border: 1px solid rgba(148,163,184,0.45);
+      padding: 7px 9px;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 12px;
+      outline: none;
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+    }
+
+    input:focus, textarea:focus {
+      border-color: rgba(248,181,52,0.8);
+      box-shadow: 0 0 0 1px rgba(248,181,52,0.5);
+      background: rgba(15,23,42,1);
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .contact-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: grid;
+      gap: 8px;
+    }
+
+    .contact-meta-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .contact-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--bg-chip);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+    }
+
+    .contact-value strong {
+      display: block;
+      color: var(--text-main);
+    }
+
+    footer {
+      margin-top: 42px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(31,41,55,0.9);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--primary);
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .hero-right {
+        order: -1;
+      }
+      .page-shell {
+        padding-inline: 14px;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+      }
+      .contact-grid {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .cards-grid {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .hero-left {
+        padding: 18px 14px;
+      }
+      .stats-strip {
+        padding: 10px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-mark">
+          <span>LX</span>
+        </div>
+        <div class="brand-text">
+          <!-- غيّر اسم الشركة هنا لو حاب -->
+          <h1>لكسوريا لحلول الأعمال</h1>
+          <span>استشارات، أتمتة، هوية رقمية</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#services">الخدمات</a>
+        <a href="#sectors">القطاعات</a>
+        <a href="#about">عن لكسوريا</a>
+        <a href="#contact">تواصل معنا</a>
+      </div>
+      <div class="nav-cta">
+        <div class="chip">
+          <span class="chip-dot"></span>
+          نستقبل مشاريع جديدة حالياً
+        </div>
+        <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+          احجز استشارة
+          <span class="icon">↙</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-left">
+        <div class="hero-pill">
+          <span class="tag-dot"></span>
+          شريك أعمال وتقنية يفهم لغة السوق السعودي
+        </div>
+        <h2 class="hero-title">
+          نبني <span class="highlight">حلول أعمال متكاملة</span>
+          ترفع قيمة شركتك وتضبط تشغيلك اليومي.
+        </h2>
+        <p class="hero-subtitle">
+          لكسوريا لحلول الأعمال تقدّم استشارات عملية في نموذج العمل، الأتمتة، والهوية الرقمية
+          موجهة لروّاد الأعمال والشركات الصغيرة والمتوسطة في السعودية والخليج.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            طلب جلسة استشارية
+            <span class="icon">↙</span>
+          </button>
+          <button class="btn-ghost" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+            الاطلاع على الخدمات
+          </button>
+        </div>
+        <div class="hero-bottom">
+          <div class="hero-metric">
+            <strong>+50</strong>
+            مشروع واستشارة في مجالات مختلفة.<br><!-- عدّل الرقم حسب واقعك -->
+          </div>
+          <div class="hero-metric">
+            <strong>+30%</strong>
+            متوسط تحسين في الكفاءة والتكاليف بعد الأتمتة.
+          </div>
+          <div class="hero-metric">
+            <strong>شراكات مستمرة</strong>
+            نفضل علاقة طويلة مع عملائنا بدل مشروع وينتهي.
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="blur-orbit"></div>
+          <div class="hero-card-header">
+            <div>
+              <div class="hero-card-title">لوحة متابعة مشاريع لكسوريا</div>
+              <div style="font-size:10px;color:var(--text-muted);">
+                مثال لطريقة مراقبة مؤشرات الأداء لعملائنا.
+              </div>
+            </div>
+            <div class="status-pill">Real-Time View</div>
+          </div>
+          <div class="hero-grid">
+            <div class="stat-card">
+              <div class="stat-label">تقدم تنفيذ الخطة</div>
+              <div class="stat-value">82%</div>
+              <div class="stat-badge">
+                ↑ 10% هذا الشهر
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">عائد الاستثمار المتوقع</div>
+              <div class="stat-value">3.1x</div>
+              <div class="stat-badge">
+                ⚡ نموذج عمل محدث
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">تكاليف التشغيل</div>
+              <div class="stat-value">-21%</div>
+              <div class="stat-badge negative">
+                ↓ أتمتة وحوكمة
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">رضا العملاء</div>
+              <div class="stat-value">95%</div>
+              <div class="stat-badge">
+                ★★★★★ تقييمات
+              </div>
+            </div>
+          </div>
+          <div class="mini-timeline">
+            <div class="timeline-row">
+              <span class="key">1. تشخيص</span>
+              <span>تحليل الوضع الحالي والفرص.</span>
+            </div>
+            <div class="timeline-row">
+              <span class="key">2. تصميم</span>
+              <span>خارطة طريق ونموذج عمل قابل للتطبيق.</span>
+            </div>
+            <div class="timeline-row">
+              <span class="key">3. تنفيذ</span>
+              <span>تطبيق، متابعة، وتعديل مستمر.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">خدمات لكسوريا الأساسية</h2>
+          <p class="section-sub">
+            نعمل معك من أول فكرة حتى تشغيلها: تحليل، تصميم، تنفيذ، وقياس.
+            بإمكانك اختيار خدمة واحدة أو باقة متكاملة حسب وضع شركتك.
+          </p>
+        </div>
+        <div class="tag-strip">
+          <span class="active">استراتيجية</span>
+          <span>تشغيل</span>
+          <span>تقنية</span>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-header-row">
+            <div class="card-icon">🎯</div>
+            <div class="card-label">Business Strategy</div>
+          </div>
+          <h3 class="card-title">تصميم نموذج العمل وخارطة الطريق</h3>
+          <p class="card-text">
+            نساعدك تحدد نموذج الإيرادات، شرائح العملاء، وقنوات الوصول
+            بطريقة تناسب واقع السوق وتنافسيتك.
+          </p>
+          <ul class="card-list">
+            <li>تحليل وضع الشركة والمنافسين.</li>
+            <li>تحديث أو بناء نموذج عمل جديد.</li>
+            <li>خارطة طريق تنفيذية بمدد زمنية واضحة.</li>
+          </ul>
+          <div class="card-footer">
+            <span>مثالية للشركات الناشئة والمتوسطة.</span>
+            <a href="#contact">طلب عرض استشاري ↙</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header-row">
+            <div class="card-icon">⚙️</div>
+            <div class="card-label">Process & Automation</div>
+          </div>
+          <h3 class="card-title">أتمتة العمليات وتحسين الكفاءة</h3>
+          <p class="card-text">
+            نربط بين فرقك وأنظمتك بحيث تقلل التكرار اليدوي،
+            وتزيد سرعة التنفيذ ودقة التقارير.
+          </p>
+          <ul class="card-list">
+            <li>رسم رحلة العمل وتحديد نقاط الهدر.</li>
+            <li>اقتراح وربط أنظمة (CRM / ERP / Helpdesk).</li>
+            <li>لوحات تحكم للإدارة ومؤشرات أداء.</li>
+          </ul>
+          <div class="card-footer">
+            <span>يقلل التكاليف ويرفع جودة الخدمة.</span>
+            <a href="#contact">احجز جلسة تشخيصية ↙</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header-row">
+            <div class="card-icon">💡</div>
+            <div class="card-label">Brand & Digital</div>
+          </div>
+          <h3 class="card-title">الهوية وتجربة العميل الرقمية</h3>
+          <p class="card-text">
+            نضبط الصورة والطريقة اللي يشوفك فيها العميل
+            من أول زيارة للموقع إلى ما بعد البيع.
+          </p>
+          <ul class="card-list">
+            <li>تطوير أو تحديث الهوية البصرية.</li>
+            <li>هيكلة مواقع ومتاجر إلكترونية.</li>
+            <li>تصميم رحلة عميل متكاملة (Customer Journey).</li>
+          </ul>
+          <div class="card-footer">
+            <span>تناسق بين الشكل والأداء الفعلي.</span>
+            <a href="#contact">ابدأ ببناء هويتك ↙</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTORS -->
+    <section id="sectors">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">القطاعات التي نخدمها</h2>
+          <p class="section-sub">
+            نركّز على روّاد الأعمال والشركات الصغيرة والمتوسطة في:
+            التجزئة، الخدمات، التقنية، التعليم، واللوجستيات.
+          </p>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stats-strip-main">
+          نساعدك تترجم رؤيتك لأرقام واضحة:
+          <strong>إيرادات، هوامش ربح، وتجربة عميل محسّنة.</strong>
+        </div>
+
+        <div class="stat-pill">
+          <span class="kpi">تجزئة ومتاجر</span>
+          تطوير المتاجر التقليدية والرقمية وتحسين تجربة الشراء.
+        </div>
+        <div class="stat-pill">
+          <span class="kpi">شركات الخدمات</span>
+          ضبط طريقة استقبال العملاء وتقديم الخدمة والمتابعة.
+        </div>
+        <div class="stat-pill">
+          <span class="kpi">شركات تقنية</span>
+          مواءمة النموذج التجاري مع المنتج التقني وفريق العمل.
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">عن لكسوريا</h2>
+          <p class="section-sub">
+            فريق يجمع بين خبرة الأعمال وخبرة التقنية، عملنا سابقاً مع شركات ناشئة،
+            منشآت صغيرة ومتوسطة، وجهات أكبر تحتاج شريك يفهم السياق المحلي.
+          </p>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <h3 class="card-title">فهم للسوق والأنظمة</h3>
+          <p class="card-text">
+            نأخذ في الاعتبار الأنظمة المحلية، المتطلبات الحكومية،
+            وبيئة المنافسة في السوق السعودي والخليجي.
+          </p>
+          <ul class="card-list">
+            <li>مواءمة مع رؤية 2030.</li>
+            <li>تركيز على الاستدامة المالية للمشروع.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">لغة واحدة مع الإدارة والفِرق</h3>
+          <p class="card-text">
+            تقارير مبسطة للإدارة العليا، وتفاصيل كافية للفرق التشغيلية والتقنية
+            بدون تعقيد أو مبالغة.
+          </p>
+          <ul class="card-list">
+            <li>مخرجات قابلة للتطبيق مباشرة.</li>
+            <li>متابعة لتنفيذ التوصيات.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">شراكات طويلة المدى</h3>
+          <p class="card-text">
+            نفضّل شراكة مستمرة مع عملائنا، نتابع فيها النتائج،
+            ونحدّث الخطط عند تغيّر ظروف السوق.
+          </p>
+          <ul class="card-list">
+            <li>لقاءات دورية لمراجعة مؤشرات الأداء.</li>
+            <li>تعديلات على الخطة حسب البيانات الجديدة.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">تواصل معنا</h2>
+          <p class="section-sub">
+            اكتب لنا نبذة عن نشاط شركتك والتحديات الحالية،
+            ونرجع لك لجدولة جلسة استشارية أولية.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>نموذج طلب استشارة</h3>
+          <p>
+            تعبئة النموذج تساعدنا نفهم وضعك قبل التواصل معك،
+            بحيث تكون الجلسة الأولى مركزة ومباشرة.
+          </p>
+          <!-- ملاحظة: mailto حل بسيط. لو عندك باك إند/API تقدر تغيّر action -->
+          <form class="contact-form" action="mailto:info@luxoria.sa" method="POST" enctype="text/plain">
+            <div class="field-group">
+              <label for="name">الاسم / اسم الجهة</label>
+              <input id="name" name="الاسم" type="text" placeholder="مثال: مؤسسة لكسوريا التجارية" required />
+            </div>
+            <div class="field-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input id="email" name="البريد الإلكتروني" type="email" placeholder="example@company.com" required />
+            </div>
+            <div class="field-group">
+              <label for="phone">رقم التواصل (جوال / واتساب)</label>
+              <input id="phone" name="رقم التواصل" type="tel" placeholder="05xxxxxxxx" required />
+            </div>
+            <div class="field-group">
+              <label for="topic">ملخص عن النشاط والاحتياج</label>
+              <textarea id="topic" name="تفاصيل الطلب" placeholder="مثال: نرغب في تطوير نموذج العمل وأتمتة عمليات المبيعات وخدمة العملاء." required></textarea>
+            </div>
+            <div style="margin-top:6px;display:flex;justify-content:flex-start;">
+              <button type="submit" class="btn-primary">
+                إرسال الطلب
+                <span class="icon">↙</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-meta">
+            <div class="contact-meta-row">
+              <div class="contact-icon">📍</div>
+              <div class="contact-value">
+                <strong>الموقع</strong>
+                <span>الرياض – المملكة العربية السعودية (اجتماعات حضورية وعن بُعد).</span>
+              </div>
+            </div>
+
+            <div class="contact-meta-row">
+              <div class="contact-icon">📞</div>
+              <div class="contact-value">
+                <strong>الهاتف / واتساب</strong>
+                <span>+966 5x xxx xxxx</span> <!-- غيّر الرقم هنا -->
+              </div>
+            </div>
+
+            <div class="contact-meta-row">
+              <div class="contact-icon">✉️</div>
+              <div class="contact-value">
+                <strong>البريد الرسمي</strong>
+                <span>info@luxoria.sa</span> <!-- غيّر الإيميل هنا -->
+              </div>
+            </div>
+
+            <div class="contact-meta-row">
+              <div class="contact-icon">🌐</div>
+              <div class="contact-value">
+                <strong>حسابات التواصل</strong>
+                <span>LinkedIn · X (Twitter) · Instagram</span>
+              </div>
+            </div>
+
+            <div class="contact-meta-row">
+              <div class="contact-icon">🤝</div>
+              <div class="contact-value">
+                <strong>جلسة تعريفية أولى</strong>
+                <span>مدة الجلسة 30–45 دقيقة عبر أونلاين أو حضوري حسب المتاح.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-row">
+        <div>
+          © <span id="year"></span> لكسوريا لحلول الأعمال. جميع الحقوق محفوظة.
+        </div>
+        <div class="footer-links">
+          <!-- عدّل الروابط لحساباتك -->
+          <a href="#top">العودة للأعلى</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
